@@ -9,3 +9,8 @@ DEST-PORT,123,DIRECT
 DOMAIN,timestamp.apple.com,DIRECT
 DOMAIN,files.sundayonline.top,DIRECT
 DOMAIN-SUFFIX,xclient.info,DIRECT,extended-matching
+
+# Meta AI / Muse (api.muse.ai, hatch-api.meta.ai, ...): unsupported from HK exits.
+# Community-maintained list: https://github.com/VPSDance/ai-proxy-rules
+# Needs a "Muse AI" policy group (provided by the SNTP subscription); without it only these rules fail.
+RULE-SET,https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/main/rules/surge/meta-ai.list,Muse AI,extended-matching
